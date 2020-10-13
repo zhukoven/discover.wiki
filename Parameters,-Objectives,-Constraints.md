@@ -9,9 +9,12 @@ A set of variables that can be adjusted.
 Outputs are the metrics that we calculate from our parametric model. These outputs are supposed to tell the algorithm what we're looking for in our design. Without this algorithm will just produce random designs.
 
 ## Objectives
-The functions representing the goals of the problem.
+The functions representing the **goals** of the problem.
+> The key to Objectives is that we don't know a concrete idea of what the resulting value should be - and that's the whole point of optimization.
 - Minimize value
 - Maximize value
+
+> To drive an optimization problem we always need at least 1 objective.
 
 ## Constraints
 Functions representing conditions that make a valid solution.
