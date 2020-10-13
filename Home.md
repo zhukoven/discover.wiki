@@ -11,8 +11,3 @@ The following components are included in the Discover plugin for Grasshopper:
 - Objective: sends a numerical value as an objective to the Discover server.
 - Constraint: sends a numerical value as a constraint to the Discover server.
 - Screenshot: captures a screenshot of each design.
-
-### Installing Grasshopper components:
-In Grasshopper, choose `File > Special Folders > Components` folder. Make sure you delete all earlier versions of `Discover.gha` if there are any. Save the `gha` file to that directory.
-Right-click the `File > Properties >` make sure there is no "blocked" text
-Restart Rhino and Grasshopper
