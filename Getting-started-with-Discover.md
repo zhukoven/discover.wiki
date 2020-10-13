@@ -56,3 +56,5 @@ Type this command and hit Enter: pip install -r requirements.txt
 Type this command and hit Enter: python server.py
 If you see an error in the Command Prompt at any point during this process, take a screenshot of the command prompt and send it to support@colidescope.com with a description of the steps you took during installation.
 If you find a bug in Discover, you can submit it to the development team using the link below. If you include an email address we will notify you when we release a fix.
+
+Official page: https://colidescope.github.io/discover/
