@@ -8,8 +8,10 @@ A set of variables that can be adjusted.
 # Output types
 Outputs are the metrics that we calculate from our parametric model. These outputs are supposed to tell the algorithm what we're looking for in our design. Without this algorithm will just produce random designs.
 
+> Any number we generate as an output from our Grasshopper model we can assign to an either Objective or Constraint. Objectives are always trying to get the better result, whil Constraints are just trying to meet the requirements.
+
 ## Objectives
-The functions representing the **goals** of the problem.
+Functions representing the **goals** of the problem.
 > The key to Objectives is that we don't know a concrete idea of what the resulting value should be - and that's the whole point of optimization.
 - Minimize value
 - Maximize value
@@ -18,6 +20,7 @@ The functions representing the **goals** of the problem.
 
 ## Constraints
 Functions representing conditions that make a valid solution.
-- Must be equal to a certain value
-- Must be smaller than a certain value
-- Must be greater than a certain value
+> Constraint gives us a hard condition that represents whether the design is successful or not. The number 1 goal of the algorithm will be to satisfy all the constraints.
+- Must be **equal** to a certain value (hard constraint)
+- Must be **smaller** than a certain value
+- Must be **greater** than a certain value
